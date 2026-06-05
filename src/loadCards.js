@@ -1,24 +1,24 @@
 import axios from "axios";
 
 export const colorCategories = {
-  whiteBtn: "w",
-  blueBtn: "u",
-  blackBtn: "b",
-  redBtn: "r",
-  greenBtn: "g",
-  multicolorBtn: "m",
-  colorlessBtn: "colorless",
+  WhiteBtn: "w",
+  BlueBtn: "u",
+  BlackBtn: "b",
+  RedBtn: "r",
+  GreenBtn: "g",
+  MulticolorBtn: "m",
+  ColorlessBtn: "colorless",
 };
 
 export const typeCategories = {
-    creatureBtn: "t:creature",
-    artifactBtn: "t:artifact",
-    landBtn: "t=land",
-    enchantmentBtn: "t:enchantment",
-    battleBtn: "t:battle",
-    planeswalkerBtn: "t:planeswalker",
-    instantBtn: "t:instant",
-    sorceryBtn: "t:sorcery"   
+    CreatureBtn: "t:creature",
+    ArtifactBtn: "t:artifact",
+    LandBtn: "t=land",
+    EnchantmentBtn: "t:enchantment",
+    BattleBtn: "t:battle",
+    PlaneswalkerBtn: "t:planeswalker",
+    InstantBtn: "t:instant",
+    SorceryBtn: "t:sorcery"   
 }
 
 export async function grabCategory(url) {

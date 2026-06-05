@@ -42,12 +42,8 @@ async function loadCategory(id) {
     const url = `https://api.scryfall.com/cards/search?q=${encodeURIComponent(query)}`;
     const cards = await grabCategory(url)
     allCards = cards.cards;
-    console.log(allCards)
-    console.log(url)
     currentPage = 1;
     nextPageUrl = cards.nextPage;
-    console.log(nextPageUrl)
-    console.log(activeFilters)
     showPage(currentPage)
 }
 
@@ -55,7 +51,7 @@ function updateFilters(){
     if(activeFilters.size === 0){
         currentFilters.textContent = "Current Filters :"
     }else{
-        currentFilters.textContent = `Current Filters : ${[...activeFilters].join(" ")}`;
+        currentFilters.textContent = `Current Filters : ${[...activeFilters].map(filter => filter.replace(/Btn$/, " ")).join(" ")}`;
     }
 }
 
