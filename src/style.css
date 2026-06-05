@@ -1,0 +1,58 @@
+.wholeContainer{
+    display: flex;
+    flex-direction: row;
+}
+
+.sidebar{
+    display: flex;
+    height: 85vh;
+    flex-direction: column;
+    width: 15vw;
+    background-color: purple;
+}
+
+.cardDisplay{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.cardShow{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1em;
+    width: 100%;
+}
+
+.cardShow img{
+    height: 10em;
+    width: 10em;
+}
+
+.buttonsCont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 85%;
+    height: 5%;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+}
+
+.battleCard{
+    transform: rotate(90deg);
+}
+
+.active{
+    opacity: 0.5;
+}
+
+#clearFilt{
+    width: 8em;
+}

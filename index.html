@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite-project</title>
+  </head>
+  <body>
+    <header>
+      <h1>MTG card finder!</h1>
+    </header>
+    <div class="wholeContainer">
+    <div class="sidebar" id="sidebar">
+      <h1>Categories</h1>
+      <p id="currentFilt"> Current Filters : </p>
+      <button id="clearFilt">Clear Filters</button>
+      <div id="categoryColor">
+        <details>
+          <summary>Colors</summary>
+          <button id="whiteBtn">White</button>
+          <button id="blackBtn">Black</button>
+          <button id="blueBtn">Blue</button>
+          <button id="greenBtn">Green</button>
+          <button id="redBtn">Red</button>
+        </details>
+      </div>
+      <div id="categoryType">
+        <details>
+          <summary>Card Type</summary>
+          <details>
+            <summary>Permanent</summary>
+            <button id="landBtn">Land</button>
+            <button id="creatureBtn">Creature</button>
+            <button id="artifactBtn">Artifact</button>
+            <button id="enchantmentBtn">Enchantment</button>
+            <button id="planeswalkerBtn">Planeswalker</button>
+            <button id="battleBtn">Battle</button>
+          </details>
+          <details>
+            <summary>Non Permanent</summary>
+            <button id="instantBtn">Instant</button>
+            <button id="sorceryBtn">Sorcery</button>
+          </details>
+        </details>
+      </div>
+    </div>
+    <div class="cardDisplay">
+      <div class="buttonsCont">
+        <button id="prevBtn">Previous</button>
+        <select name="" id="pageSelect"></select>
+        <button id="nextBtn">Next</button>
+        </div>
+      <div id="cards" class="cardShow">
+      </div>
+    </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
